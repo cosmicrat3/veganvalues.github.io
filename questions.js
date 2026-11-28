@@ -1,245 +1,244 @@
 questions = [
     {
-        "question": "Oppression by corporations is more of a concern than oppression by governments.",
+        "question": "Animals are oppressed by the same logic that marginalized humans are oppressed",
         "effect": {
-            "econ": 10,
-            "dipl": 0,
-            "govt": -5,
-            "scty": 0
+            "inter": 10,
+            "prag": 0,
+            "tech": 0,
+            "nature": 0
         }
     },
     {
-        "question": "It is necessary for the government to intervene in the economy to protect consumers.",
+        "question": "One struggle one fight, human freedom animal rights",
         "effect": {
-            "econ": 10,
-            "dipl": 0,
-            "govt": 0,
-            "scty": 0
+            "inter": 10,
+            "prag": 0,
+            "tech": 0,
+            "nature": 0
         }
     },
     {
-        "question": "The freer the markets, the freer the people.",
+        "question": "Bringing up any connection to humans when it comes to animal oppression just distracts us from the real victims",
         "effect": {
-            "econ": -10,
-            "dipl": 0,
-            "govt": 0,
-            "scty": 0
+            "inter": -10,
+            "prag": 0,
+            "tech": 0,
+            "nature": 0
         }
     },
     {
-        "question": "It is better to maintain a balanced budget than to ensure welfare for all citizens.",
+        "question": "Human rights activists don't show solidarity with animals, so why should animals have to share a movement with them?",
         "effect": {
-            "econ": -10,
-            "dipl": 0,
-            "govt": 0,
-            "scty": 0
+            "inter": -10,
+            "prag": 0,
+            "tech": 0,
+            "nature": 0
         }
     },
     {
-        "question": "Publicly-funded research is more beneficial to the people than leaving it to the market.",
+        "question": "Forming coalitions with other causes is an important way to introduce people to animal rights.",
         "effect": {
-            "econ": 10,
-            "dipl": 0,
-            "govt": 0,
-            "scty": 10
+            "inter": 10,
+            "prag": 0,
+            "tech": 0,
+            "nature": 0,
         }
     },
     {
-        "question": "Tariffs on international trade are important to encourage local production.",
+        "question": "Lab-grown meat is an overblown scam",
         "effect": {
-            "econ": 5,
-            "dipl": 0,
-            "govt": -10,
-            "scty": 0
+            "inter": 0,
+            "prag": 0,
+            "tech": -10,
+            "nature": 0
         }
     },
     {
-        "question": "From each according to his ability, to each according to his needs.",
+        "question": "Animal oppression will never end as long as we have an economy that runs on exploiting labor",
         "effect": {
-            "econ": 10,
-            "dipl": 0,
-            "govt": 0,
-            "scty": 0
+            "inter": 10,
+            "prag": 0,
+            "tech": 0,
+            "nature": 0
         }
     },
     {
-        "question": "It would be best if social programs were abolished in favor of private charity.",
-        "effect": {
-            "econ": -10,
-            "dipl": 0,
-            "govt": 0,
-            "scty": 0
+        "question": "Veganism isn't right-wing or left-wing - it is apolitical": {
+            "inter": -10,
+            "prag": 0,
+            "tech": 0,
+            "nature": 0
         }
     },
     {
-        "question": "Taxes should be increased on the rich to provide for the poor.",
+        "question": "Genocide isn't vegan.",
         "effect": {
-            "econ": 10,
-            "dipl": 0,
-            "govt": 0,
-            "scty": 0
+            "inter": 10,
+            "prag": 0,
+            "tech": 0,
+            "nature": 0
         }
     },
     {
-        "question": "Inheritance is a legitimate form of wealth.",
+        "question": "As long as someone is vegan, we shouldn't care what other views they hold, even if unsavory.",
         "effect": {
-            "econ": -10,
-            "dipl": 0,
-            "govt": 0,
-            "scty": -5
+            "inter": -10,
+            "prag": 0,
+            "tech": 0,
+            "nature": 0
         }
     },
     {
-        "question": "Basic utilities like roads and electricity should be publicly owned.",
+        "question": "Veganism is feminism brought to its natural conclusions.",
         "effect": {
-            "econ": 10,
-            "dipl": 0,
-            "govt": 0,
-            "scty": 0
+            "inter": 10,
+            "prag": 0,
+            "tech": 0,
+            "nature": 0
         }
     },
     {
-        "question": "Government intervention is a threat to the economy.",
+      "question": "A world of vegan capitalism isn't a world of animal liberation",
         "effect": {
-            "econ": -10,
-            "dipl": 0,
-            "govt": 0,
-            "scty": 0
+            "inter": 10,
+            "prag": 0,
+            "tech": -5,
+            "nature": 0
         }
     },
     {
-        "question": "Those with a greater ability to pay should receive better healthcare.",
+        "question": "White veganism is a real and legitimate problem.",
         "effect": {
-            "econ": -10,
-            "dipl": 0,
-            "govt": 0,
-            "scty": 0
+            "inter": -10,
+            "prag": 0,
+            "tech": 0,
+            "nature": 0
         }
     },
     {
-        "question": "Quality education is a right of all people.",
+        "question": "Veganism shouldn't just be about individual animals, it should be a way of ending our domination of all of nature.",
         "effect": {
-            "econ": 10,
-            "dipl": 0,
-            "govt": 0,
-            "scty": 5
+            "inter": 10,
+            "prag": 0,
+            "tech": 0,
+            "nature": 5
         }
     },
     {
-        "question": "The means of production should belong to the workers who use them.",
+        "question": "Animal rights and the left-wing are natural allies.",
         "effect": {
-            "econ": 10,
-            "dipl": 0,
-            "govt": 0,
-            "scty": 0
+            "inter": 10,
+            "prag": 0,
+            "tech": 0,
+            "nature": 0
         }
     },
     {
-        "question": "The United Nations should be abolished.",
+        "question": "The effective altruist movement is hurting the animal cause more than helping",
         "effect": {
-            "econ": 0,
-            "dipl": -10,
-            "govt": -5,
-            "scty": 0
+            "inter": 0,
+            "prag": -10,
+            "tech": -5,
+            "nature": 0
         }
     },
     {
-        "question": "Military action by our nation is often necessary to protect it.",
+        "question": "The promotion of welfare laws and technology will lead to greater acceptance of animal exploitation",
         "effect": {
-            "econ": 0,
-            "dipl": -10,
-            "govt": -10,
-            "scty": 0
+            "inter": 0,
+            "prag": -10,
+            "tech": -10,
+            "nature": 0
         }
     },
     {
-        "question": "I support regional unions, such as the European Union.",
+        "question": "Abolition is the goal, but if animal suffering can be meaningfully reduced in the meantime through welfare, we should pursue it.",
         "effect": {
-            "econ": -5,
-            "dipl": 10,
-            "govt": 10,
-            "scty": 5
+            "inter": 0,
+            "prag": 10,
+            "tech": 10,
+            "nature": 0,
         }
     },
     {
-        "question": "It is important to maintain our national sovereignty.",
+        "question": "Cage-free campaigns are one of the biggest wastes of money and time the movement has ever invested in.",
         "effect": {
-            "econ": 0,
-            "dipl": -10,
-            "govt": -5,
-            "scty": 0
+            "inter": 0,
+            "prag": -10,
+            "tech": 0,
+            "nature": 0
         }
     },
     {
-        "question": "A united world government would be beneficial to mankind.",
+        "question": "Vegetarianism is still a step in a positive direction, even if it's not perfect.",
         "effect": {
-            "econ": 0,
-            "dipl": 10,
-            "govt": 0,
-            "scty": 0
+            "inter": 0,
+            "prag": 10,
+            "tech": 0,
+            "nature": 0
         }
     },
     {
-        "question": "It is more important to retain peaceful relations than to further our strength.",
+        "question": "Ten imperfect vegans are better than one perfect vegan.",
         "effect": {
-            "econ": 0,
-            "dipl": 10,
-            "govt": 0,
-            "scty": 0
+            "inter": 0,
+            "prag": 10,
+            "tech": 0,
+            "nature": 0
         }
     },
     {
-        "question": "Wars do not need to be justified to other countries.",
+        "question": "Lab-grown meat isn't vegan - it's still exploitation of animal flesh regardless of suffering",
         "effect": {
-            "econ": 0,
-            "dipl": -10,
-            "govt": -10,
-            "scty": 0
+            "inter": 0,
+            "prag": -10,
+            "tech": -10,
+            "nature": 0
         }
     },
     {
-        "question": "Military spending is a waste of money.",
+        "question": "Investing in realistic vegan meat production and price reduction is one of the main elements that will get us to a vegan future.",
         "effect": {
-            "econ": 0,
-            "dipl": 10,
-            "govt": 10,
-            "scty": 0
+            "inter": 0,
+            "prag": 10,
+            "tech": 10,
+            "nature": 0
         }
     },
     {
-        "question": "International aid is a waste of money.",
+        "question": "We shouldn't partner with non-vegan groups or individuals, even to achieve our temporary goals quicker. That's like feminists partnering with wife beaters.",
         "effect": {
-            "econ": -5,
-            "dipl": -10,
-            "govt": 0,
-            "scty": 0
+            "inter": -5,
+            "prag": -10,
+            "tech": 0,
+            "nature": 0
         }
     },
     {
-        "question": "My nation is great.",
+        "question": "Our message can't be compromised. We must state our goal is to end all animal use, and never concentrate on single-issue campaigns which end just one form.",
         "effect": {
-            "econ": 0,
-            "dipl": -10,
-            "govt": 0,
-            "scty": 0
+            "inter": 0,
+            "prag": -10,
+            "tech": 0,
+            "nature": 0
         }
     },
     {
-        "question": "Research should be conducted on an international scale.",
+        "question": "Using an environmental protection angle to advance plant-based eating is a worthwhile pursuit.",
         "effect": {
-            "econ": 0,
-            "dipl": 10,
-            "govt": 0,
-            "scty": 10
+            "inter": 0,
+            "prag": 10,
+            "tech": 0,
+            "nature": 10
         }
     },
     {
         "question": "Governments should be accountable to the international community.",
         "effect": {
-            "econ": 0,
-            "dipl": 10,
-            "govt": 5,
-            "scty": 0
+            "inter": 0,
+            "prag": 10,
+            "tech": 5,
+            "nature": 0
         }
     },
     {
