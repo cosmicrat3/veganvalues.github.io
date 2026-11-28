@@ -233,7 +233,7 @@ questions = [
         }
     },
     {
-        "question": "Governments should be accountable to the international community.",
+        "question": "Getting people to eat plant-based is more important than why they are going plant-based.",
         "effect": {
             "inter": 0,
             "prag": 10,
@@ -242,39 +242,39 @@ questions = [
         }
     },
     {
-        "question": "Even when protesting an authoritarian government, violence is not acceptable.",
+        "question": "Technology should be used to reduce wild animal suffering where it can.",
         "effect": {
-            "econ": 0,
-            "dipl": 5,
-            "govt": -5,
-            "scty": 0
+            "inter": 0,
+            "prag": 0,
+            "tech": 5,
+            "nature": -10
         }
     },
     {
-        "question": "My religious values should be spread as much as possible.",
+        "question": "Seeing nature as freedom is a dangerous fallacy - animals can suffer just as much in nature as they do at the hands of humans.",
         "effect": {
-            "econ": 0,
-            "dipl": -5,
-            "govt": -10,
-            "scty": -10
+            "inter": 0,
+            "prag": 0,
+            "tech": 0,
+            "nature": -10
         }
     },
     {
-        "question": "Our nation's values should be spread as much as possible.",
+        "question": "Telling people to go vegan except for cheese is a bad tactic. It's all or nothing.",
         "effect": {
-            "econ": 0,
-            "dipl": -10,
-            "govt": -5,
-            "scty": 0
+            "inter": 0,
+            "prag": -10,
+            "tech": 0,
+            "nature": 0
         }
     },
     {
-        "question": "It is very important to maintain law and order.",
+        "question": "Even if sad, wild animal suffering is the circle of life, and the way things are meant to be. Veganism is about abolishing exploitation, not suffering.",
         "effect": {
-            "econ": 0,
-            "dipl": -5,
-            "govt": -10,
-            "scty": -5
+            "inter": 0,
+            "prag": 0,
+            "tech": 0,
+            "nature": 10
         }
     },
     {
