@@ -1,2 +1,2 @@
-# 8values.github.io
-The 8values Political Quiz measures individuals' political values, including Equality, Nation, Liberty, Tradition, Markets, World, Authority, and Progress.
+# veganvalues.github.io
+The Vegan Values Political Quiz measures individuals' vegan values, including Intersectionality, Single-Issue, Consequentalism, Deontology, Technology, Preservation, Freedom, and Suffering.
