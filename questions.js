@@ -1,6 +1,6 @@
 questions = [
     {
-        "question": "Animals are oppressed by the same logic that marginalized humans are oppressed",
+        "question": "Animals are oppressed by the same systems that humans are oppressed by",
         "effect": {
             "inter": 10,
             "prag": 0,
@@ -9,16 +9,7 @@ questions = [
         }
     },
     {
-        "question": "One struggle one fight, human freedom animal rights",
-        "effect": {
-            "inter": 10,
-            "prag": 0,
-            "tech": 0,
-            "nature": 0
-        }
-    },
-    {
-        "question": "Bringing up any connection to humans when it comes to animal oppression just distracts us from the real victims",
+        "question": "Bringing up any connection to humans when it comes to animal oppression just distracts us from the real victims.",
         "effect": {
             "inter": -10,
             "prag": 0,
@@ -45,7 +36,7 @@ questions = [
         }
     },
     {
-        "question": "Lab-grown meat is an overblown scam",
+        "question": "Lab-grown meat is an overblown scam.",
         "effect": {
             "inter": 0,
             "prag": 0,
@@ -54,7 +45,7 @@ questions = [
         }
     },
     {
-        "question": "Animal oppression will never end as long as we have an economy that runs on exploiting labor",
+        "question": "Animal oppression will never end as long as we have an economy that runs on exploiting labor.",
         "effect": {
             "inter": 10,
             "prag": 0,
@@ -63,7 +54,7 @@ questions = [
         }
     },
     {
-        "question": "Veganism isn't right-wing or left-wing - it is apolitical": {
+        "question": "Veganism isn't right-wing or left-wing - it is apolitical.": {
             "inter": -10,
             "prag": 0,
             "tech": 0,
@@ -89,15 +80,6 @@ questions = [
         }
     },
     {
-        "question": "Veganism is feminism brought to its natural conclusions.",
-        "effect": {
-            "inter": 10,
-            "prag": 0,
-            "tech": 0,
-            "nature": 0
-        }
-    },
-    {
       "question": "A world of vegan capitalism isn't a world of animal liberation",
         "effect": {
             "inter": 10,
@@ -109,19 +91,10 @@ questions = [
     {
         "question": "White veganism is a real and legitimate problem.",
         "effect": {
-            "inter": -10,
-            "prag": 0,
-            "tech": 0,
-            "nature": 0
-        }
-    },
-    {
-        "question": "Veganism shouldn't just be about individual animals, it should be a way of ending our domination of all of nature.",
-        "effect": {
             "inter": 10,
             "prag": 0,
             "tech": 0,
-            "nature": 5
+            "nature": 0
         }
     },
     {
@@ -143,11 +116,11 @@ questions = [
         }
     },
     {
-        "question": "The promotion of welfare laws and technology will lead to greater acceptance of animal exploitation",
+        "question": "Promoting welfare reforms, even if they reduce some suffering, is a betrayal of the cause of abolition.",
         "effect": {
             "inter": 0,
             "prag": -10,
-            "tech": -10,
+            "tech": 0,
             "nature": 0
         }
     },
@@ -215,7 +188,7 @@ questions = [
         }
     },
     {
-        "question": "Our message can't be compromised. We must state our goal is to end all animal use, and never concentrate on single-issue campaigns which end just one form.",
+        "question": "We shouldn't run campaigns like fur bans which end a single form of animal use while leaving others intact.",
         "effect": {
             "inter": 0,
             "prag": -10,
@@ -251,7 +224,7 @@ questions = [
         }
     },
     {
-        "question": "Seeing nature as freedom is a dangerous fallacy - animals can suffer just as much in nature as they do at the hands of humans.",
+        "question": "Animals don't care if they're suffering because of humans or because of nature. True veganism should seek to assist free-living animals just as much as animals harmed by humans.",
         "effect": {
             "inter": 0,
             "prag": 0,
@@ -269,7 +242,7 @@ questions = [
         }
     },
     {
-        "question": "Even if sad, wild animal suffering is the circle of life, and the way things are meant to be. Veganism is about abolishing exploitation, not suffering.",
+        "question": "Even if it's sad, wild animal suffering is the circle of life,  and we have no right to interfere. Veganism is about abolishing exploitation, not reducing all suffering.",
         "effect": {
             "inter": 0,
             "prag": 0,
@@ -281,315 +254,90 @@ questions = [
         "question": "Liberating animals can only be done through a mass shift in mindset, not through redirecting industries.",
         "effect": {
             "inter": 0,
-            "prag": 0,
+            "prag": -5,
             "tech": -10,
             "nature": 0
         }
     },
     {
-        "question": "The sacrifice of some civil liberties is necessary to protect us from acts of terrorism.",
+        "question": "Animal exploitation stems from a disrespect for nature's balance, and achieving animal freedom means a return to nature's prior state.",
         "effect": {
-            "econ": 0,
-            "dipl": 0,
-            "govt": -10,
-            "scty": 0
+            "inter": 0,
+            "prag": 0,
+            "tech": -5,
+            "nature": 10
         }
     },
     {
-        "question": "Government surveillance is necessary in the modern world.",
+        "question": "There is nothing inherently wrong with eating the egg of a rescued chicken who doesn't want anything more to do with it. The harm solely comes from normaizing the industry which does cause chickens to suffer.",
         "effect": {
-            "econ": 0,
-            "dipl": 0,
-            "govt": -10,
-            "scty": 0
+            "inter": 0,
+            "prag": 10,
+            "tech": 0,
+            "nature": 0,
         }
     },
     {
-        "question": "The very existence of the state is a threat to our liberty.",
+        "question": "Even if an animal doesn't suffer or die, using them for human benefit is wrong and will always be wrong on principle.",
         "effect": {
-            "econ": 0,
-            "dipl": 0,
-            "govt": 10,
-            "scty": 0
+            "inter": 0,
+            "prag": 0,
+            "tech": 10,
+            "nature": 0
         }
     },
     {
-        "question": "Regardless of political opinions, it is important to side with your country.",
+        "question": "Accidental crop deaths aren't irrelevant. They are something that vegans should legtimately care about and address as part of creating a vegan food system.",
         "effect": {
-            "econ": 0,
-            "dipl": -10,
-            "govt": -10,
-            "scty": -5
+            "inter": 0,
+            "prag": 5,
+            "tech": 5,
+            "nature": 0,
         }
     },
     {
-        "question": "All authority should be questioned.",
+        "question": "Humane slaughter theoretically exists, even if a system that employs it could never be created at scale. Suffering is the problem, not death.",
         "effect": {
-            "econ": 0,
-            "dipl": 0,
-            "govt": 10,
-            "scty": 5
+            "inter": 0,
+            "prag": 5,
+            "tech": 10,
+            "nature": 5
         }
     },
     {
-        "question": "It is important that the government follows the majority opinion, even if it is wrong.",
+        "question": "Veganism shouldn't be defined as far as possible or practicable. If someone can't live without exploiting animals, it is morally correct for them to die.",
         "effect": {
-            "econ": 0,
-            "dipl": 0,
-            "govt": 10,
-            "scty": 0
+            "inter": 0,
+            "prag": -10,
+            "tech": 10,
+            "nature": 0
         }
     },
     {
-        "question": "Environmental regulations are essential.",
+        "question": "It would be better if humans went extinct and the planet was fully reclaimed by nature.",
         "effect": {
-            "econ": 5,
-            "dipl": 0,
-            "govt": 0,
-            "scty": 10
+            "inter": -5,
+            "prag": -5,
+            "tech": 0,
+            "nature": 10
         }
     },
     {
-        "question": "A better world will come from automation, science, and technology.",
+        "question": "Lab grown meat and other technological innovations are simply propping up vegan capitalism. They should be opposed as a distraction from veganism as a liberation movement.",
         "effect": {
-            "econ": 0,
-            "dipl": 0,
-            "govt": 0,
-            "scty": 10
+            "inter": 5,
+            "prag": -5,
+            "tech": -10,
+            "nature": 0
         }
     },
     {
-        "question": "Children should be educated in religious or traditional values.",
+        "question": "Veganism has been dominated by white male theorists who only use Western rationalist values. Veganism should be re-imagined as an eco-feminist movement with less focus on Western philosophy.",
         "effect": {
-            "econ": 0,
-            "dipl": 0,
-            "govt": -5,
-            "scty": -10
-        }
-    },
-    {
-        "question": "Traditions are of no value on their own.",
-        "effect": {
-            "econ": 0,
-            "dipl": 0,
-            "govt": 0,
-            "scty": 10
-        }
-    },
-    {
-        "question": "Religion should play a role in government.",
-        "effect": {
-            "econ": 0,
-            "dipl": 0,
-            "govt": -10,
-            "scty": -10
-        }
-    },
-    {
-        "question": "Churches should be taxed the same way other institutions are taxed.",
-        "effect": {
-            "econ": 5,
-            "dipl": 0,
-            "govt": 0,
-            "scty": 10
-        }
-    },
-    {
-        "question": "Climate change is currently one of the greatest threats to our way of life.",
-        "effect": {
-            "econ": 0,
-            "dipl": 0,
-            "govt": 0,
-            "scty": 10
-        }
-    },
-    {
-        "question": "It is important that we work as a united world to combat climate change.",
-        "effect": {
-            "econ": 0,
-            "dipl": 10,
-            "govt": 0,
-            "scty": 10
-        }
-    },
-    {
-        "question": "Society was better many years ago than it is now.",
-        "effect": {
-            "econ": 0,
-            "dipl": 0,
-            "govt": 0,
-            "scty": -10
-        }
-    },
-    {
-        "question": "It is important that we maintain the traditions of our past.",
-        "effect": {
-            "econ": 0,
-            "dipl": 0,
-            "govt": 0,
-            "scty": -10
-        }
-    },
-    {
-        "question": "It is important that we think in the long term, beyond our lifespans.",
-        "effect": {
-            "econ": 0,
-            "dipl": 0,
-            "govt": 0,
-            "scty": 10
-        }
-    },
-    {
-        "question": "Reason is more important than maintaining our culture.",
-        "effect": {
-            "econ": 0,
-            "dipl": 0,
-            "govt": 0,
-            "scty": 10
-        }
-    },
-    {
-        "question": "Drug use should be legalized or decriminalized.",
-        "effect": {
-            "econ": 0,
-            "dipl": 0,
-            "govt": 10,
-            "scty": 2
-        }
-    },
-    {
-        "question": "Same-sex marriage should be legal.",
-        "effect": {
-            "econ": 0,
-            "dipl": 0,
-            "govt": 10,
-            "scty": 10
-        }
-    },
-    {
-        "question": "No cultures are superior to others.",
-        "effect": {
-            "econ": 0,
-            "dipl": 10,
-            "govt": 5,
-            "scty": 10
-        }
-    },
-    {
-        "question": "Sex outside marriage is immoral.",
-        "effect": {
-            "econ": 0,
-            "dipl": 0,
-            "govt": -5,
-            "scty": -10
-        }
-    },
-    {
-        "question": "If we accept migrants at all, it is important that they assimilate into our culture.",
-        "effect": {
-            "econ": 0,
-            "dipl": 0,
-            "govt": -5,
-            "scty": -10
-        }
-    },
-    {
-        "question": "Abortion should be prohibited in most or all cases.",
-        "effect": {
-            "econ": 0,
-            "dipl": 0,
-            "govt": -10,
-            "scty": -10
-        }
-    },
-    {
-        "question": "Gun ownership should be prohibited for those without a valid reason.",
-        "effect": {
-            "econ": 0,
-            "dipl": 0,
-            "govt": -10,
-            "scty": 0
-        }
-    },
-    {
-        "question": "I support single-payer, universal healthcare.",
-        "effect": {
-            "econ": 10,
-            "dipl": 0,
-            "govt": 0,
-            "scty": 0
-        }
-    },
-    {
-        "question": "Prostitution should be illegal.",
-        "effect": {
-            "econ": 0,
-            "dipl": 0,
-            "govt": -10,
-            "scty": -10
-        }
-    },
-    {
-        "question": "Maintaining family values is essential.",
-        "effect": {
-            "econ": 0,
-            "dipl": 0,
-            "govt": 0,
-            "scty": -10
-        }
-    },
-    {
-        "question": "To chase progress at all costs is dangerous.",
-        "effect": {
-            "econ": 0,
-            "dipl": 0,
-            "govt": 0,
-            "scty": -10
-        }
-    },
-    {
-        "question": "Genetic modification is a force for good, even on humans.",
-        "effect": {
-            "econ": 0,
-            "dipl": 0,
-            "govt": 0,
-            "scty": 10
-        }
-    },
-    {
-        "question": "We should open our borders to immigration.",
-        "effect": {
-            "econ": 0,
-            "dipl": 10,
-            "govt": 10,
-            "scty": 0
-        }
-    },
-    {
-        "question": "Governments should be as concerned about foreigners as they are about their own citizens.",
-        "effect": {
-            "econ": 0,
-            "dipl": 10,
-            "govt": 0,
-            "scty": 0
-        }
-    },
-    {
-        "question": "All people - regardless of factors like culture or sexuality - should be treated equally.",
-        "effect": {
-            "econ": 10,
-            "dipl": 10,
-            "govt": 10,
-            "scty": 10
-        }
-    },
-    {
-        "question": "It is important that we further my group's goals above all others.",
-        "effect": {
-            "econ": -10,
-            "dipl": -10,
-            "govt": -10,
-            "scty": -10
+            "inter": 10,
+            "prag": 0,
+            "tech": 0,
+            "nature": 5
         }
     }
 ];
